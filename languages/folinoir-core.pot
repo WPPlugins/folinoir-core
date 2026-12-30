@@ -1,0 +1,217 @@
+# Copyright (C) 2026 wpaladin
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Folinoir Core 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/folinoir-core\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28T17:31:31+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: folinoir-core\n"
+
+#. Plugin Name of the plugin
+#: folinoir-core.php
+msgid "Folinoir Core"
+msgstr ""
+
+#. Description of the plugin
+#: folinoir-core.php
+msgid "Registers the Portfolio post type and the Project Types and Project Tags taxonomies for the Folinoir theme."
+msgstr ""
+
+#. Author of the plugin
+#: folinoir-core.php
+msgid "wpaladin"
+msgstr ""
+
+#. Author URI of the plugin
+#: folinoir-core.php
+msgid "https://profiles.wordpress.org/wpaladin"
+msgstr ""
+
+#: folinoir-core.php:36
+msgid "Portfolio"
+msgstr ""
+
+#: folinoir-core.php:37
+#: folinoir-core.php:49
+#: folinoir-core.php:50
+msgid "Project"
+msgstr ""
+
+#: folinoir-core.php:38
+msgid "Projects"
+msgstr ""
+
+#: folinoir-core.php:39
+#: folinoir-core.php:40
+msgid "Add New Project"
+msgstr ""
+
+#: folinoir-core.php:41
+msgid "Edit Project"
+msgstr ""
+
+#: folinoir-core.php:42
+msgid "New Project"
+msgstr ""
+
+#: folinoir-core.php:43
+msgid "View Project"
+msgstr ""
+
+#: folinoir-core.php:44
+msgid "View Projects"
+msgstr ""
+
+#: folinoir-core.php:45
+msgid "Edit Projects"
+msgstr ""
+
+#: folinoir-core.php:46
+msgid "All Projects"
+msgstr ""
+
+#: folinoir-core.php:47
+msgid "Search Projects"
+msgstr ""
+
+#: folinoir-core.php:48
+msgid "Projects list"
+msgstr ""
+
+#: folinoir-core.php:51
+msgid "Project Archives"
+msgstr ""
+
+#: folinoir-core.php:52
+msgid "Project Cover"
+msgstr ""
+
+#: folinoir-core.php:53
+msgid "Set project cover"
+msgstr ""
+
+#: folinoir-core.php:54
+msgid "Use as project cover"
+msgstr ""
+
+#: folinoir-core.php:55
+msgid "No projects found"
+msgstr ""
+
+#: folinoir-core.php:56
+msgid "No projects found in Trash"
+msgstr ""
+
+#: folinoir-core.php:73
+#: folinoir-core.php:75
+msgid "Project Types"
+msgstr ""
+
+#: folinoir-core.php:74
+msgid "Project Type"
+msgstr ""
+
+#: folinoir-core.php:76
+msgid "Search Project Types"
+msgstr ""
+
+#: folinoir-core.php:77
+msgid "All Project Types"
+msgstr ""
+
+#: folinoir-core.php:78
+#: folinoir-core.php:79
+msgid "Parent Project Type"
+msgstr ""
+
+#: folinoir-core.php:80
+msgid "Edit Project Type"
+msgstr ""
+
+#: folinoir-core.php:81
+msgid "View Project Type"
+msgstr ""
+
+#: folinoir-core.php:82
+msgid "Update Project Type"
+msgstr ""
+
+#: folinoir-core.php:83
+msgid "Add New Type"
+msgstr ""
+
+#: folinoir-core.php:84
+msgid "New Type Name"
+msgstr ""
+
+#: folinoir-core.php:85
+msgid "Project Type Archives"
+msgstr ""
+
+#: folinoir-core.php:86
+msgid "No project types found"
+msgstr ""
+
+#: folinoir-core.php:87
+msgid "&larr; Go to Project Types"
+msgstr ""
+
+#: folinoir-core.php:101
+#: folinoir-core.php:103
+msgid "Project Tags"
+msgstr ""
+
+#: folinoir-core.php:102
+msgid "Project Tag"
+msgstr ""
+
+#: folinoir-core.php:104
+msgid "Search Project Tags"
+msgstr ""
+
+#: folinoir-core.php:105
+msgid "Popular Project Tags"
+msgstr ""
+
+#: folinoir-core.php:106
+msgid "All Project Tags"
+msgstr ""
+
+#: folinoir-core.php:107
+msgid "Most Popular"
+msgstr ""
+
+#: folinoir-core.php:108
+msgid "Edit Project Tag"
+msgstr ""
+
+#: folinoir-core.php:109
+msgid "View Project Tag"
+msgstr ""
+
+#: folinoir-core.php:110
+msgid "Add New Project Tag"
+msgstr ""
+
+#: folinoir-core.php:111
+msgid "Add New Tag"
+msgstr ""
+
+#: folinoir-core.php:112
+msgid "New Tag Name"
+msgstr ""
+
+#: folinoir-core.php:113
+msgid "Project Tags list"
+msgstr ""
+
+#: folinoir-core.php:114
+msgid "No project tags found"
+msgstr ""
